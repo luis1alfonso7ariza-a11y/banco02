@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <title>Document</title>
+            </head>
+            <body>
+                //14.01
+                    <style>
+                    .caja {
+                      display: block;            /* 👈 Cambio realizado */
+                        width: 100px;
+                          height: 100px;
+                            background-color: tomato;
+                              margin: 10px;
+                                text-align: center;
+                                  line-height: 100px;        /* Centra el texto verticalmente */
+                                    color: white;
+                                      font-weight: bold;
+                                        border-radius: 10px;
+                                        }
+                                        </style>
+                                        </head>
+                                        <body>
+                                        
+                                        <h2>Ejemplo con display: block;</h2>
+                                        
+                                        <div class="caja">Caja 1</div>
+                                        <div class="caja">Caja 2</div>
+                                        <div class="caja">Caja 3</div>
+                                        
+                                        <p>🔍 Observa que cada caja aparece una debajo de otra, ocupando toda la línea.</p>
+                                        
+                                        //taller1402
+                                        <style>
+                                        .caja {
+                                          display: inline;           /* 👈 Cambio realizado */
+                                            width: 100px;              /* ❌ No se aplicará */
+                                              height: 100px;             /* ❌ No se aplicará */
+                                                background-color: tomato;
+                                                  margin: 10px;
+                                                    text-align: center;
+                                                      line-height: 100px;        /* No se nota porque no hay altura fija */
+                                                        color: white;
+                                                          font-weight: bold;
+                                                            border-radius: 10px;
+                                                            }
+                                                            </style>
+                                                            </head>
+                                                            <body>
+                                                            
+                                                            <h2>Ejemplo con display: inline;</h2>
+                                                            
+                                                            <div class="caja">Caja 1</div>
+                                                            <div class="caja">Caja 2</div>
+                                                            <div class="caja">Caja 3</div>
+                                                            
+                                                            <p>🔍 Observa que las cajas aparecen en línea como texto, y el ancho y alto fijos ya no se aplican.</p
+                                                            
+                                                            
+                                                            //taller1501
+                                                            
+                                                            <!DOCTYPE html>
+                                                            <html lang="es">
+                                                            <head>
+                                                            <meta charset="UTF-8">
+                                                            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+                                                            <title>Flexbox - justify-content</title>
+                                                            <style>
+                                                            .contenedor {
+                                                              display: flex;                 
+                                                                justify-content: center;       /* 👈 Cambia este valor: flex-start | center | flex-end | space-between | space-around */
+                                                                  align-items: center;           
+                                                                    height: 200px;
+                                                                      background-color: #f5f5f5;
+                                                                        padding: 10px;
+                                                                          border: 2px solid #ccc;
+                                                                          }
+                                                                          
+                                                                          .item {
+                                                                            width: 50px;
+                                                                              height: 50px;
+                                                                                background-color: #4CAF50;
+                                                                                  color: white;
+                                                                                    text-align: center;
+                                                                                      line-height: 50px;
+                                                                                        border-radius: 8px;
+                                                                                          font-weight: bold;
+                                                                                            margin: 5px;
+                                                                                            }
+                                                                                            </style>
+                                                                                            </head>
+                                                                                            <body>
+                                                                                            
+                                                                                            <h2>Ejemplo 1: justify-content</h2>
+                                                                                            
+                                                                                            <div class="contenedor">
+                                                                                              <div class="item">1</div>
+                                                                                                <div class="item">2</div>
+                                                                                                  <div class="item">3</div>
+                                                                                                  </div>
+                                                                                                  
+                                                                                                  <p>🔍 <b>Prueba:</b> Cambia <code>justify-content</code> en el CSS a:
+                                                                                                    <code>flex-start</code>, <code>center</code> o <code>flex-end</code>
+                                                                                                      y observa cómo cambian las cajas horizontalmente.</p>
+                                                                                                      
+                                                                                                      //taller1502
+                                                                                                      
+                                                                                                      <!DOCTYPE html>
+                                                                                                      <html lang="es">
+                                                                                                      <head>
+                                                                                                      <meta charset="UTF-8">
+                                                                                                      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+                                                                                                      <title>Flexbox - align-items</title>
+                                                                                                      <style>
+                                                                                                      .contenedor {
+                                                                                                        display: flex;                 
+                                                                                                          justify-content: center;       /* Alineación horizontal */
+                                                                                                            align-items: flex-start;       /* 👈 Cambia este valor: flex-start | center | flex-end */
+                                                                                                              height: 200px;
+                                                                                                                background-color: #f5f5f5;
+                                                                                                                  padding: 10px;
+                                                                                                                    border: 2px solid #ccc;
+                                                                                                                    }
+                                                                                                                    
+                                                                                                                    .item {
+                                                                                                                      width: 50px;
+                                                                                                                        height: 50px;
+                                                                                                                          background-color: #4CAF50;
+                                                                                                                            color: white;
+                                                                                                                              text-align: center;
+                                                                                                                                line-height: 50px;
+                                                                                                                                  border-radius: 8px;
+                                                                                                                                    font-weight: bold;
+                                                                                                                                      margin: 5px;
+                                                                                                                                      }
+                                                                                                                                      </style>
+                                                                                                                                      </head>
+                                                                                                                                      <body>
+                                                                                                                                      
+                                                                                                                                      <h2>Ejemplo 2: align-items</h2>
+                                                                                                                                      
+                                                                                                                                      <div class="contenedor">
+                                                                                                                                        <div class="item">1</div>
+                                                                                                                                          <div class="item">2</div>
+                                                                                                                                            <div class="item">3</div>
+                                                                                                                                            </div>
+                                                                                                                                            
+                                                                                                                                            <p>🔍 <b>Prueba:</b> Cambia <code>align-items</code> a 
+                                                                                                                                            <code>flex-start</code>, <code>center</code> o <code>flex-end</code>
+                                                                                                                                            y observa cómo las cajas se mueven verticalmente dentro del contenedor.</p>
+                                                                                                                                            
+                                                                                                                                            </body>
+                                                                                                                                            </html>
+                                                                                                                                            
+                                                                                                                                            //taller1601
+                                                                                                                                            <!DOCTYPE html>
+                                                                                                                                            <html lang="es">
+                                                                                                                                            <head>
+                                                                                                                                            <meta charset="UTF-8">
+                                                                                                                                            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+                                                                                                                                            <title>Ejercicio 1: Botón con efecto hover</title>
+                                                                                                                                            <style>
+                                                                                                                                            .boton {
+                                                                                                                                              background-color: #4CAF50;       /* Color de fondo normal */
+                                                                                                                                                color: white;                    /* Texto blanco */
+                                                                                                                                                  padding: 10px 20px;              /* Espaciado interno */
+                                                                                                                                                    border: none;                    /* Sin borde */
+                                                                                                                                                      border-radius: 5px;              /* Bordes redondeados */
+                                                                                                                                                        cursor: pointer;                 /* Mano al pasar el mouse */
+                                                                                                                                                          transition: background-color 0.3s; /* Suaviza el cambio de color */
+                                                                                                                                                          }
+                                                                                                                                                          
+                                                                                                                                                          .boton:hover {
+                                                                                                                                                            background-color: #45a049;       /* Color al pasar el mouse */
+                                                                                                                                                            }
+                                                                                                                                                            </style>
+                                                                                                                                                            </head>
+                                                                                                                                                            <body>
+                                                                                                                                                            
+                                                                                                                                                            <h2>Ejercicio 1: Botón con efecto hover</h2>
+                                                                                                                                                            
+                                                                                                                                                            <button class="boton">Pásame por encima</button>
+                                                                                                                                                            
+                                                                                                                                                            <p>🔍 Al pasar el cursor sobre el botón, su color cambia suavemente.</p>
+                                                                                                                                                            
+                                                                                                                                                            </body>
+                                                                                                                                                            </html>
+                                                                                                                                                            
+                                                                                                                                                            //taller1602
+                                                                                                                                                            <!DOCTYPE html>
+                                                                                                                                                            <html lang="es">
+                                                                                                                                                            <head>
+                                                                                                                                                            <meta charset="UTF-8">
+                                                                                                                                                            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+                                                                                                                                                            <title>Ejercicio 1: Botón con efecto hover</title>
+                                                                                                                                                            <style>
+                                                                                                                                                            .boton {
+                                                                                                                                                              background-color: #4CAF50;       /* Color de fondo normal */
+                                                                                                                                                                color: white;                    /* Texto blanco */
+                                                                                                                                                                  padding: 10px 20px;              /* Espaciado interno */
+                                                                                                                                                                    border: none;                    /* Sin borde */
+                                                                                                                                                                      border-radius: 5px;              /* Bordes redondeados */
+                                                                                                                                                                        cursor: pointer;                 /* Mano al pasar el mouse */
+                                                                                                                                                                          transition: background-color 0.3s; /* Suaviza el cambio de color */
+                                                                                                                                                                          }
+                                                                                                                                                                          
+                                                                                                                                                                          .boton:hover {
+                                                                                                                                                                            background-color: #45a049;       /* Color al pasar el mouse */
+                                                                                                                                                                            }
+                                                                                                                                                                            </style>
+                                                                                                                                                                            </head>
+                                                                                                                                                                            <body>
+                                                                                                                                                                            
+                                                                                                                                                                            <h2>Ejercicio 1: Botón con efecto hover</h2>
+                                                                                                                                                                            
+                                                                                                                                                                            <button class="boton">Pásame por encima</button>
+                                                                                                                                                                            
+                                                                                                                                                                            <p>🔍 Al pasar el cursor sobre el botón, su color cambia suavemente.</p>
+                                                                                                                                                                            
+                                                                                                                                                                            </body>
+                                                                                                                                                                            </html>
+                                                                                                                                                                            
+                                                                                                                                                                            
+                                                                                                                                                                            </body>
+                                                                                                                                                                            </html>>

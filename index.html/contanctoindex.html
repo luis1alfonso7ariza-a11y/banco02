@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto - Banco Gamer</title>
+  <style>
+    /* 🎨 PALETA DE COLORES */
+    :root {
+      --fondo: #0a0a1a;
+      --tarjeta: #001133;
+      --resaltado: #00bfff;
+      --acento: #0077ff;
+      --texto: #ffffff;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: var(--fondo);
+      color: var(--texto);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 20px;
+    }
+
+    /* 📨 FORMULARIO DE CONTACTO */
+    .contacto-container {
+      background: #141428;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 0 20px #00bfff33;
+      width: 400px;
+      text-align: center;
+      animation: aparecer 0.7s ease;
+    }
+
+    @keyframes aparecer {
+      from {opacity: 0; transform: scale(0.9);}
+      to {opacity: 1; transform: scale(1);}
+    }
+
+    h2 {
+      color: var(--resaltado);
+      margin-bottom: 15px;
+      font-size: 1.8em;
+    }
+
+    p {
+      color: #aaa;
+      font-size: 0.9em;
+      margin-bottom: 20px;
+    }
+
+    label {
+      display: block;
+      text-align: left;
+      margin-top: 10px;
+      color: #ccc;
+      font-size: 0.9em;
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border-radius: 6px;
+      border: 1px solid #333;
+      background: #1c1c2e;
+      color: var(--texto);
+      font-size: 0.95em;
+      transition: border-color 0.3s, box-shadow 0.3s;
+    }
+
+    input:focus, textarea:focus {
+      border-color: var(--resaltado);
+      box-shadow: 0 0 8px var(--resaltado);
+      outline: none;
+    }
+
+    textarea {
+      resize: none;
+      height: 100px;
+    }
+
+    button {
+      width: 100%;
+      margin-top: 20px;
+      padding: 12px;
+      background: var(--resaltado);
+      border: none;
+      border-radius: 6px;
+      color: #000;
+      font-weight: bold;
+      font-size: 1em;
+      cursor: pointer;
+      transition: background 0.3s, transform 0.2s;
+    }
+
+    button:hover {
+      background: var(--acento);
+      color: #fff;
+      box-shadow: 0 0 10px var(--acento);
+      transform: scale(1.03);
+    }
+
+    footer {
+      margin-top: 15px;
+      font-size: 0.8em;
+      color: #666;
+    }
+
+    @media (max-width: 450px) {
+      .contacto-container {
+        width: 95%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <section class="contacto-container">
+    <h2>Contáctanos</h2>
+    <p>¿Tienes dudas sobre tu Cuenta Gamer Diamante Azul tu Cuenta XP ¡Escríbenos!</p>
+
+    <form action="#" method="post">
+      <label for="nombre">Nombre completo</label>
+      <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+
+      <label for="email">Correo electrónico</label>
+      <input type="email" id="email" name="email" placeholder="tunombre@correo.com" required>
+
+      <label for="asunto">Asunto</label>
+      <input type="text" id="asunto" name="asunto" placeholder="Ej: Consulta sobre tarjeta" required>
+
+      <label for="mensaje">Mensaje</label>
+      <textarea id="mensaje" name="mensaje" placeholder="Escribe tu mensaje aquí..." required></textarea>
+
+      <button type="submit">Enviar Mensaje</button>
+    </form>
+
+    <footer>© 2025 Banco Gamer | Todos los derechos reservados</footer>
+  </section>
+  
+  <button onclick="window.location.href='index.html'">salir</button>
+
+</body>
+</html>

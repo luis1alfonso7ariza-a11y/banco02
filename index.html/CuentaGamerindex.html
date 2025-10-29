@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cuenta Gamer</title>
+  <style>
+    /* 🎨 PALETA DE COLORES */
+    :root {
+      --fondo: #0a0a0f;
+      --tarjeta: #1c1c1c;
+      --resaltado: #5eff00;
+      --acento: #ff00ff;
+      --texto: #ffffff;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: var(--fondo);
+      color: var(--texto);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    header h1 {
+      color: var(--resaltado);
+      font-size: 2em;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+    }
+
+    header p {
+      color: #aaa;
+      font-size: 1em;
+    }
+
+    /* 💳 TARJETA GAMER */
+    .credit-card {
+      background: linear-gradient(135deg, #1c1c1c, #333);
+      color: white;
+      width: 360px;
+      height: 220px;
+      border-radius: 20px;
+      padding: 20px 25px;
+      box-shadow: 0 0 20px #00ffff55;
+      position: relative;
+      margin-bottom: 40px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .credit-card:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 25px #00ffffaa;
+    }
+
+    .bank-logo {
+      font-size: 1.3em;
+      font-weight: bold;
+      letter-spacing: 1px;
+      color: var(--resaltado);
+    }
+
+    .chip {
+      width: 50px;
+      margin-top: 20px;
+    }
+
+    .card-number {
+      font-size: 1.2em;
+      letter-spacing: 2px;
+      margin: 20px 0;
+    }
+
+    .card-info {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.9em;
+    }
+
+    .card-holder,
+    .card-expiry {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .label {
+      font-size: 0.7em;
+      color: #ccc;
+      margin-bottom: 5px;
+    }
+
+    .xp-logo {
+      position: absolute;
+      bottom: 20px;
+      right: 25px;
+      font-weight: bold;
+      font-size: 1.2em;
+      color: #FFD700;
+    }
+
+    /* 📝 FORMULARIO DE REGISTRO */
+    form {
+      background: #141428;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 0 15px #00ffff33;
+      width: 320px;
+      text-align: left;
+    }
+
+    form h3 {
+      text-align: center;
+      color: var(--acento);
+      margin-bottom: 15px;
+    }
+
+    label {
+      display: block;
+      margin-top: 10px;
+      font-size: 0.9em;
+      color: #ddd;
+    }
+
+    input {
+      width: 100%;
+      padding: 10px;
+      border-radius: 5px;
+      border: 1px solid #333;
+      background: #1c1c2e;
+      color: var(--texto);
+      margin-top: 5px;
+    }
+
+    input:focus {
+      outline: 2px solid var(--resaltado);
+    }
+
+    button {
+      width: 100%;
+      margin-top: 15px;
+      padding: 10px;
+      background: var(--resaltado);
+      color: #000;
+      border: none;
+      border-radius: 5px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: var(--acento);
+      color: #fff;
+      box-shadow: 0 0 10px var(--acento);
+    }
+
+    /* 📱 RESPONSIVE */
+    @media (max-width: 400px) {
+      .credit-card, form {
+        width: 90%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Banco de los juegos</h1>
+    <p>Cuenta Gamer </p>
+  </header>
+
+  <!-- 💳 TARJETA GAMER -->
+  <div class="credit-card">
+    <div class="bank-logo">Cuenta Gamer</div>
+    <div class="card-number">1234 5678 9012 3456</div>
+    <div class="card-info">
+      <div class="card-holder">
+        <div class="label">TITULAR</div>
+        <div>Juan Pérez</div>
+      </div>
+      <div class="card-expiry">
+        <div class="label">VENCE</div>
+        <div>12/28</div>
+      </div>
+    </div>
+    <div class="xp-logo">XP</div>
+  </div>
+
+  <!-- 📝 FORMULARIO DE REGISTRO -->
+  <form>
+    <h3>Registro de Cuenta Gamer</h3>
+
+    <label for="nombre">Nombre completo</label>
+    <input type="text" id="nombre" placeholder="Ej: Juan Pérez" required>
+
+    <label for="email">Correo electrónico</label>
+    <input type="email" id="email" placeholder="tunombre@correo.com" required>
+
+    <label for="password">Contraseña</label>
+    <input type="password" id="password" placeholder="********" required>
+
+    <button type="submit">Crear Cuenta</button>
+  </form>
+
+  <br>
+  <button onclick="window.location.href='index.html'">Salir</button>
+
+</body>
+</html>
+
+
+
